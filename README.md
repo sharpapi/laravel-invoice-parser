@@ -404,6 +404,20 @@ $pingResponse = $invoiceParserService->ping();
 
 ---
 
+## Links
+
+Learn more about the [Invoice Parsing API](https://sharpapi.com/en/catalog/ai/accounting-finance/invoice-parser) on SharpAPI.com.
+
+Related APIs on SharpAPI.com:
+
+- [Bank Statement Parser API](https://sharpapi.com/en/catalog/ai/accounting-finance/bank-statement-parser)
+- [Resume/CV Parsing API](https://sharpapi.com/en/catalog/ai/hr-tech/resume-cv-parsing)
+- [Document Translation API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/document-translator)
+
+SharpAPI is a product of [A2Z WEB PTE. LTD.](https://a2zweb.co/).
+
+---
+
 ## Support & Feedback
 
 For issues or suggestions, please:
